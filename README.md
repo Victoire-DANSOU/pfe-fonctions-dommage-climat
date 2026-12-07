@@ -26,7 +26,7 @@ SOURCES.md            source de chaque donnée (producteur, URL, date de téléc
 
 ## Conventions
 
-- **Langage** : Python dans des notebooks Jupyter. Code commenté 
+- **Langage** : Python dans des notebooks Jupyter. Code commenté.
 - **Nommage des notebooks** : `NN_theme_description.ipynb`, numérotés dans l'ordre du traitement. Exemples : `01_exploration_catnat.ipynb`, `02_comptage_rga_departement.ipynb`.
 - **Nommage des tables produites** : `data/processed/<theme>_<contenu>.<ext>`, par exemple `catnat_rga_commune_annee.parquet`. Le notebook qui produit une table indique son chemin.
 - **Données** : rien n'est inventé. Un nom de colonne, un code ou un chiffre est toujours vérifié dans le fichier ou dans sa documentation officielle. Toute nouvelle donnée est ajoutée à `SOURCES.md`.
